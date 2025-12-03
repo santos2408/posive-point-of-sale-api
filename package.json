@@ -1,0 +1,21 @@
+{
+  "name": "api-posive-point-of-sale",
+  "version": "0.0.0",
+  "engines": {
+    "node": "22.x",
+    "npm": "11.x"
+  },
+  "description": "API | Posive - Point of Sale",
+   "keywords": [],
+  "license": "ISC",
+  "author": "Roger Santos",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  } 
+}
